@@ -1,0 +1,6 @@
+{
+  "name": "Campus360 - College Management ERP",
+  "description": "A comprehensive, responsive College Management ERP platform for administration, faculty, and students with real-time academic workflows, database persistence, and AI assistant.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
